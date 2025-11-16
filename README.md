@@ -2,7 +2,7 @@
 ### **DataDNA Challenge – November 2025 (Onyx Data)**  
 ### **By *Doobem***  
 
-🔗 **LinkedIn:** [Doobem Oguzie]()  
+🔗 **LinkedIn:** [Doobem Oguzie](https://www.linkedin.com/in/prosper-oguzie-54a706336)  
 📧 **Email:** Prosperoguzie379@gmail.com  
 💻 **GitHub:** [Doobemoguzie](https://github.com/Doobemoguzie)  
 
